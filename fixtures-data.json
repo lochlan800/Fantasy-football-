@@ -1,17 +1,44 @@
 {
-  "gw": 12,
+  "gw": 13,
   "horizon": 5,
   "ranked": [
     {
-      "short": "AVL",
-      "name": "Aston Villa",
+      "short": "EVE",
+      "name": "Everton",
       "avg": 2.6,
       "games": [
         {
-          "opp": "IPS",
+          "opp": "AVL",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "FUL",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "BHA",
+          "venue": "A",
+          "diff": 4
+        },
+        {
+          "opp": "NFO",
           "venue": "A",
           "diff": 2
         },
+        {
+          "opp": "SUN",
+          "venue": "H",
+          "diff": 2
+        }
+      ]
+    },
+    {
+      "short": "AVL",
+      "name": "Aston Villa",
+      "avg": 2.8,
+      "games": [
         {
           "opp": "EVE",
           "venue": "H",
@@ -31,6 +58,11 @@
           "opp": "CHE",
           "venue": "A",
           "diff": 4
+        },
+        {
+          "opp": "LEE",
+          "venue": "H",
+          "diff": 3
         }
       ]
     },
@@ -40,11 +72,6 @@
       "avg": 2.8,
       "games": [
         {
-          "opp": "NEW",
-          "venue": "H",
-          "diff": 3
-        },
-        {
           "opp": "BOU",
           "venue": "A",
           "diff": 4
@@ -63,48 +90,21 @@
           "opp": "IPS",
           "venue": "H",
           "diff": 2
+        },
+        {
+          "opp": "FUL",
+          "venue": "A",
+          "diff": 3
         }
       ]
     },
     {
-      "short": "COV",
-      "name": "Coventry City",
-      "avg": 3.0,
+      "short": "LIV",
+      "name": "Liverpool",
+      "avg": 2.8,
       "games": [
         {
-          "opp": "LEE",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "IPS",
-          "venue": "H",
-          "diff": 2
-        },
-        {
-          "opp": "MUN",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "AVL",
-          "venue": "H",
-          "diff": 3
-        },
-        {
-          "opp": "BOU",
-          "venue": "A",
-          "diff": 4
-        }
-      ]
-    },
-    {
-      "short": "CRY",
-      "name": "Crystal Palace",
-      "avg": 3.0,
-      "games": [
-        {
-          "opp": "HUL",
+          "opp": "SUN",
           "venue": "H",
           "diff": 2
         },
@@ -114,8 +114,40 @@
           "diff": 4
         },
         {
-          "opp": "AVL",
+          "opp": "LEE",
+          "venue": "H",
+          "diff": 3
+        },
+        {
+          "opp": "TOT",
+          "venue": "H",
+          "diff": 3
+        },
+        {
+          "opp": "HUL",
           "venue": "A",
+          "diff": 2
+        }
+      ]
+    },
+    {
+      "short": "ARS",
+      "name": "Arsenal",
+      "avg": 3.0,
+      "games": [
+        {
+          "opp": "BRE",
+          "venue": "A",
+          "diff": 4
+        },
+        {
+          "opp": "TOT",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "BOU",
+          "venue": "H",
           "diff": 3
         },
         {
@@ -124,73 +156,9 @@
           "diff": 3
         },
         {
-          "opp": "SUN",
-          "venue": "A",
-          "diff": 3
-        }
-      ]
-    },
-    {
-      "short": "EVE",
-      "name": "Everton",
-      "avg": 3.0,
-      "games": [
-        {
-          "opp": "LIV",
-          "venue": "H",
-          "diff": 4
-        },
-        {
-          "opp": "AVL",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "FUL",
-          "venue": "H",
-          "diff": 2
-        },
-        {
-          "opp": "BHA",
-          "venue": "A",
-          "diff": 4
-        },
-        {
-          "opp": "NFO",
+          "opp": "CRY",
           "venue": "A",
           "diff": 2
-        }
-      ]
-    },
-    {
-      "short": "FUL",
-      "name": "Fulham",
-      "avg": 3.0,
-      "games": [
-        {
-          "opp": "BOU",
-          "venue": "H",
-          "diff": 3
-        },
-        {
-          "opp": "TOT",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "EVE",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "BRE",
-          "venue": "H",
-          "diff": 3
-        },
-        {
-          "opp": "LEE",
-          "venue": "A",
-          "diff": 3
         }
       ]
     },
@@ -200,11 +168,6 @@
       "avg": 3.0,
       "games": [
         {
-          "opp": "AVL",
-          "venue": "H",
-          "diff": 3
-        },
-        {
           "opp": "COV",
           "venue": "A",
           "diff": 2
@@ -223,68 +186,9 @@
           "opp": "BHA",
           "venue": "A",
           "diff": 4
-        }
-      ]
-    },
-    {
-      "short": "LEE",
-      "name": "Leeds",
-      "avg": 3.0,
-      "games": [
-        {
-          "opp": "COV",
-          "venue": "H",
-          "diff": 2
         },
         {
-          "opp": "MCI",
-          "venue": "A",
-          "diff": 5
-        },
-        {
-          "opp": "IPS",
-          "venue": "H",
-          "diff": 2
-        },
-        {
-          "opp": "LIV",
-          "venue": "A",
-          "diff": 4
-        },
-        {
-          "opp": "FUL",
-          "venue": "H",
-          "diff": 2
-        }
-      ]
-    },
-    {
-      "short": "LIV",
-      "name": "Liverpool",
-      "avg": 3.0,
-      "games": [
-        {
-          "opp": "EVE",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "SUN",
-          "venue": "H",
-          "diff": 2
-        },
-        {
-          "opp": "CHE",
-          "venue": "A",
-          "diff": 4
-        },
-        {
-          "opp": "LEE",
-          "venue": "H",
-          "diff": 3
-        },
-        {
-          "opp": "TOT",
+          "opp": "BRE",
           "venue": "H",
           "diff": 3
         }
@@ -296,11 +200,6 @@
       "avg": 3.0,
       "games": [
         {
-          "opp": "BRE",
-          "venue": "H",
-          "diff": 3
-        },
-        {
           "opp": "NEW",
           "venue": "A",
           "diff": 3
@@ -319,6 +218,11 @@
           "opp": "ARS",
           "venue": "A",
           "diff": 5
+        },
+        {
+          "opp": "NFO",
+          "venue": "H",
+          "diff": 3
         }
       ]
     },
@@ -327,11 +231,6 @@
       "name": "Newcastle",
       "avg": 3.0,
       "games": [
-        {
-          "opp": "BHA",
-          "venue": "A",
-          "diff": 4
-        },
         {
           "opp": "MUN",
           "venue": "H",
@@ -351,147 +250,19 @@
           "opp": "BRE",
           "venue": "A",
           "diff": 4
-        }
-      ]
-    },
-    {
-      "short": "TOT",
-      "name": "Spurs",
-      "avg": 3.0,
-      "games": [
-        {
-          "opp": "SUN",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "FUL",
-          "venue": "H",
-          "diff": 2
-        },
-        {
-          "opp": "ARS",
-          "venue": "H",
-          "diff": 4
-        },
-        {
-          "opp": "HUL",
-          "venue": "A",
-          "diff": 2
-        },
-        {
-          "opp": "LIV",
-          "venue": "A",
-          "diff": 4
-        }
-      ]
-    },
-    {
-      "short": "SUN",
-      "name": "Sunderland",
-      "avg": 3.0,
-      "games": [
-        {
-          "opp": "TOT",
-          "venue": "H",
-          "diff": 3
-        },
-        {
-          "opp": "LIV",
-          "venue": "A",
-          "diff": 4
-        },
-        {
-          "opp": "NEW",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "NFO",
-          "venue": "H",
-          "diff": 3
-        },
-        {
-          "opp": "CRY",
-          "venue": "H",
-          "diff": 2
-        }
-      ]
-    },
-    {
-      "short": "BOU",
-      "name": "Bournemouth",
-      "avg": 3.2,
-      "games": [
-        {
-          "opp": "FUL",
-          "venue": "A",
-          "diff": 3
-        },
-        {
-          "opp": "BHA",
-          "venue": "H",
-          "diff": 4
-        },
-        {
-          "opp": "HUL",
-          "venue": "H",
-          "diff": 2
-        },
-        {
-          "opp": "ARS",
-          "venue": "A",
-          "diff": 5
-        },
-        {
-          "opp": "COV",
-          "venue": "H",
-          "diff": 2
-        }
-      ]
-    },
-    {
-      "short": "CHE",
-      "name": "Chelsea",
-      "avg": 3.2,
-      "games": [
-        {
-          "opp": "NFO",
-          "venue": "A",
-          "diff": 2
-        },
-        {
-          "opp": "CRY",
-          "venue": "H",
-          "diff": 2
-        },
-        {
-          "opp": "LIV",
-          "venue": "H",
-          "diff": 4
         },
         {
           "opp": "MCI",
-          "venue": "A",
-          "diff": 5
-        },
-        {
-          "opp": "AVL",
           "venue": "H",
-          "diff": 3
+          "diff": 4
         }
       ]
     },
     {
       "short": "NFO",
       "name": "Nott'm Forest",
-      "avg": 3.2,
+      "avg": 3.0,
       "games": [
-        {
-          "opp": "CHE",
-          "venue": "H",
-          "diff": 4
-        },
         {
           "opp": "HUL",
           "venue": "A",
@@ -511,37 +282,106 @@
           "opp": "EVE",
           "venue": "H",
           "diff": 3
+        },
+        {
+          "opp": "MUN",
+          "venue": "A",
+          "diff": 3
         }
       ]
     },
     {
-      "short": "ARS",
-      "name": "Arsenal",
-      "avg": 3.4,
+      "short": "TOT",
+      "name": "Spurs",
+      "avg": 3.0,
       "games": [
         {
-          "opp": "MCI",
+          "opp": "FUL",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "ARS",
           "venue": "H",
           "diff": 4
         },
         {
-          "opp": "BRE",
+          "opp": "HUL",
           "venue": "A",
-          "diff": 4
+          "diff": 2
         },
         {
-          "opp": "TOT",
+          "opp": "LIV",
           "venue": "A",
-          "diff": 3
+          "diff": 4
         },
         {
           "opp": "BOU",
           "venue": "H",
           "diff": 3
+        }
+      ]
+    },
+    {
+      "short": "SUN",
+      "name": "Sunderland",
+      "avg": 3.0,
+      "games": [
+        {
+          "opp": "LIV",
+          "venue": "A",
+          "diff": 4
         },
         {
-          "opp": "MUN",
+          "opp": "NEW",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "NFO",
           "venue": "H",
+          "diff": 3
+        },
+        {
+          "opp": "CRY",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "EVE",
+          "venue": "A",
+          "diff": 3
+        }
+      ]
+    },
+    {
+      "short": "BOU",
+      "name": "Bournemouth",
+      "avg": 3.2,
+      "games": [
+        {
+          "opp": "BHA",
+          "venue": "H",
+          "diff": 4
+        },
+        {
+          "opp": "HUL",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "ARS",
+          "venue": "A",
+          "diff": 5
+        },
+        {
+          "opp": "COV",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "TOT",
+          "venue": "A",
           "diff": 3
         }
       ]
@@ -549,13 +389,8 @@
     {
       "short": "BRE",
       "name": "Brentford",
-      "avg": 3.4,
+      "avg": 3.2,
       "games": [
-        {
-          "opp": "MUN",
-          "venue": "A",
-          "diff": 3
-        },
         {
           "opp": "ARS",
           "venue": "H",
@@ -575,21 +410,63 @@
           "opp": "NEW",
           "venue": "H",
           "diff": 3
+        },
+        {
+          "opp": "IPS",
+          "venue": "A",
+          "diff": 2
         }
       ]
     },
     {
-      "short": "HUL",
-      "name": "Hull City",
-      "avg": 3.4,
+      "short": "CHE",
+      "name": "Chelsea",
+      "avg": 3.2,
       "games": [
         {
           "opp": "CRY",
-          "venue": "A",
+          "venue": "H",
           "diff": 2
         },
         {
-          "opp": "NFO",
+          "opp": "LIV",
+          "venue": "H",
+          "diff": 4
+        },
+        {
+          "opp": "MCI",
+          "venue": "A",
+          "diff": 5
+        },
+        {
+          "opp": "AVL",
+          "venue": "H",
+          "diff": 3
+        },
+        {
+          "opp": "COV",
+          "venue": "A",
+          "diff": 2
+        }
+      ]
+    },
+    {
+      "short": "COV",
+      "name": "Coventry City",
+      "avg": 3.2,
+      "games": [
+        {
+          "opp": "IPS",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "MUN",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "AVL",
           "venue": "H",
           "diff": 3
         },
@@ -599,27 +476,81 @@
           "diff": 4
         },
         {
+          "opp": "CHE",
+          "venue": "H",
+          "diff": 4
+        }
+      ]
+    },
+    {
+      "short": "FUL",
+      "name": "Fulham",
+      "avg": 3.2,
+      "games": [
+        {
           "opp": "TOT",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "EVE",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "BRE",
           "venue": "H",
           "diff": 3
         },
         {
+          "opp": "LEE",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "BHA",
+          "venue": "H",
+          "diff": 4
+        }
+      ]
+    },
+    {
+      "short": "LEE",
+      "name": "Leeds",
+      "avg": 3.2,
+      "games": [
+        {
           "opp": "MCI",
           "venue": "A",
           "diff": 5
+        },
+        {
+          "opp": "IPS",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "LIV",
+          "venue": "A",
+          "diff": 4
+        },
+        {
+          "opp": "FUL",
+          "venue": "H",
+          "diff": 2
+        },
+        {
+          "opp": "AVL",
+          "venue": "A",
+          "diff": 3
         }
       ]
     },
     {
       "short": "MCI",
       "name": "Man City",
-      "avg": 3.6,
+      "avg": 3.2,
       "games": [
-        {
-          "opp": "ARS",
-          "venue": "A",
-          "diff": 5
-        },
         {
           "opp": "LEE",
           "venue": "H",
@@ -639,6 +570,75 @@
           "opp": "HUL",
           "venue": "H",
           "diff": 2
+        },
+        {
+          "opp": "NEW",
+          "venue": "A",
+          "diff": 3
+        }
+      ]
+    },
+    {
+      "short": "CRY",
+      "name": "Crystal Palace",
+      "avg": 3.4,
+      "games": [
+        {
+          "opp": "CHE",
+          "venue": "A",
+          "diff": 4
+        },
+        {
+          "opp": "AVL",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "MUN",
+          "venue": "H",
+          "diff": 3
+        },
+        {
+          "opp": "SUN",
+          "venue": "A",
+          "diff": 3
+        },
+        {
+          "opp": "ARS",
+          "venue": "H",
+          "diff": 4
+        }
+      ]
+    },
+    {
+      "short": "HUL",
+      "name": "Hull City",
+      "avg": 3.8,
+      "games": [
+        {
+          "opp": "NFO",
+          "venue": "H",
+          "diff": 3
+        },
+        {
+          "opp": "BOU",
+          "venue": "A",
+          "diff": 4
+        },
+        {
+          "opp": "TOT",
+          "venue": "H",
+          "diff": 3
+        },
+        {
+          "opp": "MCI",
+          "venue": "A",
+          "diff": 5
+        },
+        {
+          "opp": "LIV",
+          "venue": "H",
+          "diff": 4
         }
       ]
     }
