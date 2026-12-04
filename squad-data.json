@@ -8,7 +8,7 @@
   },
   "variants": {
     "balanced": {
-      "budget_spent": 92.4,
+      "budget_spent": 92.6,
       "captain_id": 366,
       "vice_id": 453,
       "players": [
@@ -65,7 +65,7 @@
           "name": "Silva",
           "team": "BOU",
           "pos": "DEF",
-          "price": 5.1,
+          "price": 5.2,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -77,7 +77,7 @@
           "name": "Muharemovi\u0107",
           "team": "LEE",
           "pos": "DEF",
-          "price": 5.2,
+          "price": 5.3,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -195,7 +195,7 @@
       ]
     },
     "attacking": {
-      "budget_spent": 98.8,
+      "budget_spent": 98.9,
       "captain_id": 453,
       "vice_id": 366,
       "players": [
@@ -252,7 +252,7 @@
           "name": "Silva",
           "team": "BOU",
           "pos": "DEF",
-          "price": 5.1,
+          "price": 5.2,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -382,7 +382,7 @@
       ]
     },
     "value": {
-      "budget_spent": 78.7,
+      "budget_spent": 78.9,
       "captain_id": 453,
       "vice_id": 366,
       "players": [
@@ -439,7 +439,7 @@
           "name": "Silva",
           "team": "BOU",
           "pos": "DEF",
-          "price": 5.1,
+          "price": 5.2,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -451,7 +451,7 @@
           "name": "Muharemovi\u0107",
           "team": "LEE",
           "pos": "DEF",
-          "price": 5.2,
+          "price": 5.3,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -569,7 +569,7 @@
       ]
     }
   },
-  "budget_spent": 92.4,
+  "budget_spent": 92.6,
   "captain_id": 366,
   "vice_id": 453,
   "players": [
@@ -626,7 +626,7 @@
       "name": "Silva",
       "team": "BOU",
       "pos": "DEF",
-      "price": 5.1,
+      "price": 5.2,
       "starting": true,
       "captain": false,
       "vice": false,
@@ -638,7 +638,7 @@
       "name": "Muharemovi\u0107",
       "team": "LEE",
       "pos": "DEF",
-      "price": 5.2,
+      "price": 5.3,
       "starting": true,
       "captain": false,
       "vice": false,
