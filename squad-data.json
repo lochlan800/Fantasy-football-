@@ -8,7 +8,7 @@
   },
   "variants": {
     "balanced": {
-      "budget_spent": 94.1,
+      "budget_spent": 94.2,
       "captain_id": 378,
       "vice_id": 124,
       "players": [
@@ -85,11 +85,11 @@
           "setpiece": false
         },
         {
-          "id": 303,
-          "name": "Kipr\u00e9",
-          "team": "IPS",
+          "id": 175,
+          "name": "van Ewijk",
+          "team": "COV",
           "pos": "DEF",
-          "price": 3.8,
+          "price": 3.9,
           "starting": false,
           "captain": false,
           "vice": false,
@@ -195,7 +195,7 @@
       ]
     },
     "attacking": {
-      "budget_spent": 99.6,
+      "budget_spent": 97.2,
       "captain_id": 411,
       "vice_id": 426,
       "players": [
@@ -308,6 +308,18 @@
           "setpiece": true
         },
         {
+          "id": 453,
+          "name": "Barnes",
+          "team": "NEW",
+          "pos": "MID",
+          "price": 6.4,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": true,
+          "setpiece": false
+        },
+        {
           "id": 480,
           "name": "Gibbs-White",
           "team": "NFO",
@@ -320,27 +332,15 @@
           "setpiece": true
         },
         {
-          "id": 366,
-          "name": "Wirtz",
-          "team": "LIV",
+          "id": 51,
+          "name": "George Hemmings",
+          "team": "AVL",
           "pos": "MID",
-          "price": 7.9,
-          "starting": true,
+          "price": 4.3,
+          "starting": false,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": true
-        },
-        {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
-          "pos": "MID",
-          "price": 6.4,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": true,
           "setpiece": false
         },
         {
@@ -356,6 +356,18 @@
           "setpiece": false
         },
         {
+          "id": 249,
+          "name": "Barry",
+          "team": "EVE",
+          "pos": "FWD",
+          "price": 5.7,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": true,
+          "setpiece": false
+        },
+        {
           "id": 346,
           "name": "Calvert-Lewin",
           "team": "LEE",
@@ -366,23 +378,11 @@
           "vice": false,
           "pens": true,
           "setpiece": false
-        },
-        {
-          "id": 169,
-          "name": "Mheuka",
-          "team": "CHE",
-          "pos": "FWD",
-          "price": 4.5,
-          "starting": false,
-          "captain": false,
-          "vice": false,
-          "pens": false,
-          "setpiece": false
         }
       ]
     },
     "value": {
-      "budget_spent": 78.7,
+      "budget_spent": 78.2,
       "captain_id": 378,
       "vice_id": 124,
       "players": [
@@ -495,18 +495,6 @@
           "setpiece": true
         },
         {
-          "id": 366,
-          "name": "Wirtz",
-          "team": "LIV",
-          "pos": "MID",
-          "price": 7.9,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": false,
-          "setpiece": true
-        },
-        {
           "id": 453,
           "name": "Barnes",
           "team": "NEW",
@@ -517,6 +505,18 @@
           "vice": false,
           "pens": true,
           "setpiece": false
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "team": "LIV",
+          "pos": "MID",
+          "price": 7.9,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": false,
+          "setpiece": true
         },
         {
           "id": 189,
@@ -531,11 +531,11 @@
           "setpiece": false
         },
         {
-          "id": 346,
-          "name": "Calvert-Lewin",
-          "team": "LEE",
+          "id": 249,
+          "name": "Barry",
+          "team": "EVE",
           "pos": "FWD",
-          "price": 6.2,
+          "price": 5.7,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -569,7 +569,7 @@
       ]
     }
   },
-  "budget_spent": 94.1,
+  "budget_spent": 94.2,
   "captain_id": 378,
   "vice_id": 124,
   "players": [
@@ -646,11 +646,11 @@
       "setpiece": false
     },
     {
-      "id": 303,
-      "name": "Kipr\u00e9",
-      "team": "IPS",
+      "id": 175,
+      "name": "van Ewijk",
+      "team": "COV",
       "pos": "DEF",
-      "price": 3.8,
+      "price": 3.9,
       "starting": false,
       "captain": false,
       "vice": false,
