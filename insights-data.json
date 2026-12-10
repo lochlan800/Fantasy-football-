@@ -38,7 +38,7 @@
       "team": "BOU",
       "pos": "DEF",
       "price": 5.2,
-      "owned": 6.3,
+      "owned": 6.2,
       "form": 5.5,
       "xgi": 2.5,
       "actual": 0,
@@ -126,7 +126,7 @@
       "team": "MUN",
       "pos": "MID",
       "price": 7.7,
-      "owned": 13.2,
+      "owned": 13.1,
       "form": 2.0,
       "xgi": 7.7,
       "actual": 6,
@@ -183,7 +183,7 @@
       "team": "LIV",
       "pos": "MID",
       "price": 8.0,
-      "owned": 33.7,
+      "owned": 34.0,
       "form": 8.2,
       "xgi": 5.6,
       "actual": 10,
@@ -205,7 +205,7 @@
       "team": "BOU",
       "pos": "FWD",
       "price": 6.8,
-      "owned": 31.5,
+      "owned": 31.3,
       "form": 4.2,
       "xgi": 7.3,
       "actual": 11,
@@ -216,7 +216,7 @@
       "team": "HUL",
       "pos": "MID",
       "price": 5.1,
-      "owned": 8.0,
+      "owned": 7.9,
       "form": 4.8,
       "xgi": 4.5,
       "actual": 8,
@@ -249,7 +249,7 @@
       "team": "MCI",
       "pos": "MID",
       "price": 7.5,
-      "owned": 21.2,
+      "owned": 21.1,
       "form": 0.5,
       "xgi": 3.9,
       "actual": 7,
@@ -260,7 +260,7 @@
       "team": "MUN",
       "pos": "MID",
       "price": 7.7,
-      "owned": 6.0,
+      "owned": 6.1,
       "form": 4.2,
       "xgi": 4.0,
       "actual": 7,
@@ -271,7 +271,7 @@
       "team": "CHE",
       "pos": "MID",
       "price": 9.5,
-      "owned": 17.7,
+      "owned": 17.6,
       "form": 2.8,
       "xgi": 5.0,
       "actual": 8,
@@ -304,7 +304,7 @@
       "team": "NEW",
       "pos": "MID",
       "price": 6.4,
-      "owned": 21.9,
+      "owned": 22.3,
       "form": 8.2,
       "xgi": 6.2,
       "actual": 9,
@@ -347,7 +347,7 @@
       "team": "BHA",
       "pos": "MID",
       "price": 6.4,
-      "owned": 48.0,
+      "owned": 47.9,
       "form": 3.0,
       "choice": "1st",
       "duties": "Penalties, Free-kicks, Corners"
@@ -377,7 +377,7 @@
       "team": "BOU",
       "pos": "MID",
       "price": 5.9,
-      "owned": 1.2,
+      "owned": 1.1,
       "form": 3.5,
       "choice": "2nd",
       "duties": "Pens (2nd)"
@@ -387,7 +387,7 @@
       "team": "BRE",
       "pos": "FWD",
       "price": 7.7,
-      "owned": 6.4,
+      "owned": 6.6,
       "form": 2.2,
       "choice": "1st",
       "duties": "Penalties"
@@ -407,7 +407,7 @@
       "team": "CHE",
       "pos": "MID",
       "price": 9.5,
-      "owned": 17.7,
+      "owned": 17.6,
       "form": 2.8,
       "choice": "1st",
       "duties": "Penalties"
@@ -427,7 +427,7 @@
       "team": "COV",
       "pos": "MID",
       "price": 5.1,
-      "owned": 4.0,
+      "owned": 4.1,
       "form": 7.5,
       "choice": "1st",
       "duties": "Penalties, Corners"
@@ -437,7 +437,7 @@
       "team": "CRY",
       "pos": "FWD",
       "price": 6.3,
-      "owned": 1.8,
+      "owned": 1.9,
       "form": 5.0,
       "choice": "1st",
       "duties": "Penalties"
@@ -527,7 +527,7 @@
       "team": "LEE",
       "pos": "FWD",
       "price": 6.3,
-      "owned": 24.4,
+      "owned": 24.5,
       "form": 7.8,
       "choice": "1st",
       "duties": "Penalties"
@@ -547,7 +547,7 @@
       "team": "LIV",
       "pos": "MID",
       "price": 6.9,
-      "owned": 17.7,
+      "owned": 17.8,
       "form": 5.8,
       "choice": "1st",
       "duties": "Penalties, Free-kicks, Corners"
@@ -586,7 +586,7 @@
       "team": "BHA",
       "pos": "MID",
       "price": 6.4,
-      "owned": 48.0,
+      "owned": 47.9,
       "form": 3.0,
       "duties": "Penalties, Free-kicks, Corners"
     },
@@ -595,7 +595,7 @@
       "team": "BOU",
       "pos": "MID",
       "price": 7.0,
-      "owned": 37.7,
+      "owned": 37.5,
       "form": 5.2,
       "duties": "Free-kicks, Corners"
     },
@@ -640,7 +640,7 @@
       "team": "COV",
       "pos": "MID",
       "price": 5.1,
-      "owned": 4.0,
+      "owned": 4.1,
       "form": 7.5,
       "duties": "Penalties, Corners"
     },
@@ -676,7 +676,7 @@
       "team": "HUL",
       "pos": "MID",
       "price": 5.1,
-      "owned": 8.0,
+      "owned": 7.9,
       "form": 4.8,
       "duties": "Free-kicks, Corners"
     },
@@ -721,7 +721,7 @@
       "team": "LIV",
       "pos": "MID",
       "price": 6.9,
-      "owned": 17.7,
+      "owned": 17.8,
       "form": 5.8,
       "duties": "Penalties, Free-kicks, Corners"
     },
@@ -730,7 +730,7 @@
       "team": "MCI",
       "pos": "MID",
       "price": 7.5,
-      "owned": 21.2,
+      "owned": 21.1,
       "form": 0.5,
       "duties": "Free-kicks, Corners"
     },
@@ -739,7 +739,7 @@
       "team": "MUN",
       "pos": "MID",
       "price": 11.6,
-      "owned": 20.7,
+      "owned": 21.0,
       "form": 5.8,
       "duties": "Penalties, Free-kicks, Corners"
     },
@@ -748,7 +748,7 @@
       "team": "NEW",
       "pos": "DEF",
       "price": 5.2,
-      "owned": 17.2,
+      "owned": 17.3,
       "form": 4.0,
       "duties": "Free-kicks, Corners"
     },
@@ -757,7 +757,7 @@
       "team": "NFO",
       "pos": "MID",
       "price": 8.0,
-      "owned": 14.4,
+      "owned": 14.6,
       "form": 6.5,
       "duties": "Penalties, Free-kicks"
     },
@@ -777,7 +777,7 @@
       "team": "ARS",
       "pos": "DEF",
       "price": 8.2,
-      "owned": 28.5,
+      "owned": 28.6,
       "form": 3.5,
       "minutes": 1260,
       "rating": "nailed",
@@ -822,7 +822,7 @@
       "team": "BOU",
       "pos": "DEF",
       "price": 5.2,
-      "owned": 6.3,
+      "owned": 6.2,
       "form": 5.5,
       "minutes": 1260,
       "rating": "nailed",
@@ -837,7 +837,7 @@
       "team": "BRE",
       "pos": "GK",
       "price": 5.0,
-      "owned": 5.9,
+      "owned": 6.0,
       "form": 5.2,
       "minutes": 1260,
       "rating": "nailed",
@@ -852,7 +852,7 @@
       "team": "BRE",
       "pos": "DEF",
       "price": 4.6,
-      "owned": 5.3,
+      "owned": 5.5,
       "form": 6.0,
       "minutes": 1260,
       "rating": "nailed",
@@ -867,7 +867,7 @@
       "team": "BHA",
       "pos": "GK",
       "price": 4.8,
-      "owned": 26.8,
+      "owned": 26.9,
       "form": 5.8,
       "minutes": 1260,
       "rating": "nailed",
@@ -942,7 +942,7 @@
       "team": "HUL",
       "pos": "GK",
       "price": 4.7,
-      "owned": 14.2,
+      "owned": 14.3,
       "form": 6.2,
       "minutes": 1260,
       "rating": "nailed",
@@ -987,7 +987,7 @@
       "team": "LEE",
       "pos": "DEF",
       "price": 5.3,
-      "owned": 11.7,
+      "owned": 11.6,
       "form": 3.8,
       "minutes": 1260,
       "rating": "nailed",
@@ -1002,7 +1002,7 @@
       "team": "LEE",
       "pos": "MID",
       "price": 5.3,
-      "owned": 0.8,
+      "owned": 0.7,
       "form": 4.8,
       "minutes": 1260,
       "rating": "nailed",
@@ -1017,7 +1017,7 @@
       "team": "LEE",
       "pos": "GK",
       "price": 5.2,
-      "owned": 10.2,
+      "owned": 10.1,
       "form": 3.0,
       "minutes": 1260,
       "rating": "nailed",
@@ -1034,21 +1034,6 @@
       "price": 5.5,
       "owned": 4.9,
       "form": 3.8,
-      "minutes": 1260,
-      "rating": "nailed",
-      "verdict": "\ud83d\udfe2 Nailed \u2014 plays 90",
-      "mps": 90.0,
-      "starts": 14,
-      "chance": 100,
-      "news": ""
-    },
-    {
-      "name": "Virgil",
-      "team": "LIV",
-      "pos": "DEF",
-      "price": 6.5,
-      "owned": 15.9,
-      "form": 3.2,
       "minutes": 1260,
       "rating": "nailed",
       "verdict": "\ud83d\udfe2 Nailed \u2014 plays 90",
@@ -1152,7 +1137,7 @@
       "team": "NEW",
       "pos": "DEF",
       "price": 5.2,
-      "owned": 17.2,
+      "owned": 17.3,
       "form": 4.0,
       "minutes": 1259,
       "rating": "nailed",
@@ -1212,7 +1197,7 @@
       "team": "MCI",
       "pos": "FWD",
       "price": 15.8,
-      "owned": 77.0,
+      "owned": 77.1,
       "form": 6.2,
       "minutes": 1249,
       "rating": "nailed",
@@ -1227,7 +1212,7 @@
       "team": "NEW",
       "pos": "MID",
       "price": 6.4,
-      "owned": 21.9,
+      "owned": 22.3,
       "form": 8.2,
       "minutes": 1246,
       "rating": "nailed",
@@ -1242,7 +1227,7 @@
       "team": "BHA",
       "pos": "MID",
       "price": 6.4,
-      "owned": 48.0,
+      "owned": 47.9,
       "form": 3.0,
       "minutes": 1240,
       "rating": "nailed",
@@ -1257,7 +1242,7 @@
       "team": "CHE",
       "pos": "MID",
       "price": 8.0,
-      "owned": 43.0,
+      "owned": 42.6,
       "form": 3.0,
       "minutes": 1240,
       "rating": "nailed",
@@ -1317,7 +1302,7 @@
       "team": "CHE",
       "pos": "MID",
       "price": 9.5,
-      "owned": 17.7,
+      "owned": 17.6,
       "form": 2.8,
       "minutes": 1230,
       "rating": "nailed",
@@ -1362,7 +1347,7 @@
       "team": "TOT",
       "pos": "DEF",
       "price": 5.3,
-      "owned": 24.2,
+      "owned": 24.3,
       "form": 3.8,
       "minutes": 1215,
       "rating": "nailed",
@@ -1422,7 +1407,7 @@
       "team": "LEE",
       "pos": "FWD",
       "price": 6.3,
-      "owned": 24.4,
+      "owned": 24.5,
       "form": 7.8,
       "minutes": 1209,
       "rating": "nailed",
@@ -1437,27 +1422,12 @@
       "team": "BHA",
       "pos": "DEF",
       "price": 5.4,
-      "owned": 12.3,
+      "owned": 12.4,
       "form": 3.8,
       "minutes": 1200,
       "rating": "nailed",
       "verdict": "\ud83d\udfe2 Nailed \u2014 plays 90",
       "mps": 86.0,
-      "starts": 14,
-      "chance": 100,
-      "news": ""
-    },
-    {
-      "name": "Sadiki",
-      "team": "SUN",
-      "pos": "MID",
-      "price": 4.8,
-      "owned": 0.2,
-      "form": 3.2,
-      "minutes": 1195,
-      "rating": "nailed",
-      "verdict": "\ud83d\udfe2 Nailed \u2014 plays 90",
-      "mps": 85.0,
       "starts": 14,
       "chance": 100,
       "news": ""
@@ -1512,7 +1482,7 @@
       "team": "BOU",
       "pos": "FWD",
       "price": 6.8,
-      "owned": 31.5,
+      "owned": 31.3,
       "form": 4.2,
       "minutes": 1179,
       "rating": "nailed",
@@ -1572,7 +1542,7 @@
       "team": "LIV",
       "pos": "MID",
       "price": 8.0,
-      "owned": 33.7,
+      "owned": 34.0,
       "form": 8.2,
       "minutes": 1141,
       "rating": "nailed",
@@ -1587,7 +1557,7 @@
       "team": "BHA",
       "pos": "DEF",
       "price": 5.7,
-      "owned": 52.4,
+      "owned": 52.5,
       "form": 3.5,
       "minutes": 1138,
       "rating": "nailed",
@@ -1662,7 +1632,7 @@
       "team": "MUN",
       "pos": "MID",
       "price": 11.6,
-      "owned": 20.7,
+      "owned": 21.0,
       "form": 5.8,
       "minutes": 1170,
       "rating": "nailed",
@@ -1677,7 +1647,7 @@
       "team": "NFO",
       "pos": "MID",
       "price": 8.0,
-      "owned": 14.4,
+      "owned": 14.6,
       "form": 6.5,
       "minutes": 1170,
       "rating": "nailed",
@@ -1782,7 +1752,7 @@
       "team": "COV",
       "pos": "DEF",
       "price": 3.9,
-      "owned": 6.3,
+      "owned": 6.2,
       "form": 2.8,
       "minutes": 1142,
       "rating": "nailed",
@@ -1827,7 +1797,7 @@
       "team": "BOU",
       "pos": "MID",
       "price": 7.0,
-      "owned": 37.7,
+      "owned": 37.5,
       "form": 5.2,
       "minutes": 1123,
       "rating": "nailed",
@@ -1872,7 +1842,7 @@
       "team": "MCI",
       "pos": "DEF",
       "price": 5.9,
-      "owned": 11.7,
+      "owned": 11.6,
       "form": 3.8,
       "minutes": 1080,
       "rating": "nailed",
@@ -1902,7 +1872,7 @@
       "team": "LIV",
       "pos": "FWD",
       "price": 9.4,
-      "owned": 29.0,
+      "owned": 28.9,
       "form": 2.8,
       "minutes": 1074,
       "rating": "nailed",
@@ -1917,7 +1887,7 @@
       "team": "COV",
       "pos": "MID",
       "price": 5.1,
-      "owned": 4.0,
+      "owned": 4.1,
       "form": 7.5,
       "minutes": 1062,
       "rating": "nailed",
@@ -1962,7 +1932,7 @@
       "team": "AVL",
       "pos": "FWD",
       "price": 7.1,
-      "owned": 33.0,
+      "owned": 32.8,
       "form": 1.8,
       "minutes": 1008,
       "rating": "sub_risk",
@@ -2097,7 +2067,7 @@
       "team": "MUN",
       "pos": "MID",
       "price": 7.7,
-      "owned": 13.2,
+      "owned": 13.1,
       "form": 2.0,
       "minutes": 1078,
       "rating": "nailed",
@@ -2112,7 +2082,7 @@
       "team": "NEW",
       "pos": "DEF",
       "price": 4.9,
-      "owned": 1.9,
+      "owned": 2.0,
       "form": 5.5,
       "minutes": 1075,
       "rating": "nailed",
@@ -2306,8 +2276,8 @@
       "name": "Calafiori",
       "team": "ARS",
       "pos": "DEF",
-      "price": 5.7,
-      "owned": 41.6,
+      "price": 5.6,
+      "owned": 41.4,
       "form": 0.8,
       "minutes": 962,
       "rating": "nailed",
@@ -2442,7 +2412,7 @@
       "team": "ARS",
       "pos": "DEF",
       "price": 4.8,
-      "owned": 21.7,
+      "owned": 21.5,
       "form": 1.2,
       "minutes": 1001,
       "rating": "nailed",
@@ -2457,7 +2427,7 @@
       "team": "SUN",
       "pos": "DEF",
       "price": 4.1,
-      "owned": 1.6,
+      "owned": 1.7,
       "form": 5.8,
       "minutes": 1000,
       "rating": "nailed",
@@ -2547,7 +2517,7 @@
       "team": "HUL",
       "pos": "MID",
       "price": 5.1,
-      "owned": 8.0,
+      "owned": 7.9,
       "form": 4.8,
       "minutes": 959,
       "rating": "nailed",
@@ -2568,6 +2538,36 @@
       "rating": "nailed",
       "verdict": "\ud83d\udfe2 Nailed \u2014 plays 90",
       "mps": 87.0,
+      "starts": 11,
+      "chance": 100,
+      "news": ""
+    },
+    {
+      "name": "Tarkowski",
+      "team": "EVE",
+      "pos": "DEF",
+      "price": 6.1,
+      "owned": 11.2,
+      "form": -1.0,
+      "minutes": 939,
+      "rating": "nailed",
+      "verdict": "\ud83d\udfe2 Nailed \u2014 plays 90",
+      "mps": 85.0,
+      "starts": 11,
+      "chance": 100,
+      "news": ""
+    },
+    {
+      "name": "L.Miley",
+      "team": "NEW",
+      "pos": "MID",
+      "price": 5.5,
+      "owned": 0.1,
+      "form": 2.5,
+      "minutes": 933,
+      "rating": "nailed",
+      "verdict": "\ud83d\udfe2 Nailed \u2014 plays 90",
+      "mps": 85.0,
       "starts": 11,
       "chance": 100,
       "news": ""
@@ -2761,7 +2761,7 @@
       "team": "BOU",
       "pos": "MID",
       "price": 5.0,
-      "owned": 0.1,
+      "owned": 0.0,
       "form": 1.5,
       "dc90": 12.4
     },
@@ -2835,7 +2835,7 @@
       "team": "MCI",
       "pos": "FWD",
       "price": 15.8,
-      "owned": 77.0,
+      "owned": 77.1,
       "form": 6.2
     },
     {
@@ -2843,7 +2843,7 @@
       "team": "BHA",
       "pos": "DEF",
       "price": 5.7,
-      "owned": 52.4,
+      "owned": 52.5,
       "form": 3.5
     },
     {
@@ -2851,15 +2851,7 @@
       "team": "BHA",
       "pos": "MID",
       "price": 6.4,
-      "owned": 48.0,
-      "form": 3.0
-    },
-    {
-      "name": "Rogers",
-      "team": "CHE",
-      "pos": "MID",
-      "price": 8.0,
-      "owned": 43.0,
+      "owned": 47.9,
       "form": 3.0
     },
     {
@@ -2871,11 +2863,19 @@
       "form": 2.0
     },
     {
+      "name": "Rogers",
+      "team": "CHE",
+      "pos": "MID",
+      "price": 8.0,
+      "owned": 42.6,
+      "form": 3.0
+    },
+    {
       "name": "Calafiori",
       "team": "ARS",
       "pos": "DEF",
-      "price": 5.7,
-      "owned": 41.6,
+      "price": 5.6,
+      "owned": 41.4,
       "form": 0.8
     },
     {
@@ -2883,7 +2883,7 @@
       "team": "BOU",
       "pos": "MID",
       "price": 7.0,
-      "owned": 37.7,
+      "owned": 37.5,
       "form": 5.2
     },
     {
@@ -2891,7 +2891,7 @@
       "team": "LIV",
       "pos": "MID",
       "price": 8.0,
-      "owned": 33.7,
+      "owned": 34.0,
       "form": 8.2
     },
     {
@@ -2899,7 +2899,7 @@
       "team": "AVL",
       "pos": "FWD",
       "price": 7.1,
-      "owned": 33.0,
+      "owned": 32.8,
       "form": 1.8
     },
     {
@@ -2907,7 +2907,7 @@
       "team": "BOU",
       "pos": "FWD",
       "price": 6.8,
-      "owned": 31.5,
+      "owned": 31.3,
       "form": 4.2
     },
     {
@@ -2915,7 +2915,7 @@
       "team": "LIV",
       "pos": "FWD",
       "price": 9.4,
-      "owned": 29.0,
+      "owned": 28.9,
       "form": 2.8
     },
     {
@@ -2923,7 +2923,7 @@
       "team": "ARS",
       "pos": "DEF",
       "price": 8.2,
-      "owned": 28.5,
+      "owned": 28.6,
       "form": 3.5
     },
     {
@@ -2931,7 +2931,7 @@
       "team": "BHA",
       "pos": "GK",
       "price": 4.8,
-      "owned": 26.8,
+      "owned": 26.9,
       "form": 5.8
     },
     {
@@ -2939,7 +2939,7 @@
       "team": "LEE",
       "pos": "FWD",
       "price": 6.3,
-      "owned": 24.4,
+      "owned": 24.5,
       "form": 7.8
     }
   ],
@@ -2958,7 +2958,7 @@
       "team": "COV",
       "pos": "MID",
       "price": 5.1,
-      "owned": 4.0,
+      "owned": 4.1,
       "form": 7.5,
       "xgi90": 0.46
     },
@@ -2967,7 +2967,7 @@
       "team": "BRE",
       "pos": "MID",
       "price": 6.2,
-      "owned": 1.2,
+      "owned": 1.3,
       "form": 7.2,
       "xgi90": 0.41
     },
@@ -3030,7 +3030,7 @@
       "team": "BRE",
       "pos": "DEF",
       "price": 4.6,
-      "owned": 5.3,
+      "owned": 5.5,
       "form": 6.0,
       "xgi90": 0.12
     },
@@ -3057,7 +3057,7 @@
       "team": "SUN",
       "pos": "DEF",
       "price": 4.1,
-      "owned": 1.6,
+      "owned": 1.7,
       "form": 5.8,
       "xgi90": 0.17
     },
@@ -3077,19 +3077,9 @@
       "team": "NEW",
       "pos": "MID",
       "price": 6.4,
-      "owned": 21.9,
+      "owned": 22.3,
       "form": 8.2,
-      "net": 231321,
-      "cost_change": 0.1
-    },
-    {
-      "name": "Calvert-Lewin",
-      "team": "LEE",
-      "pos": "FWD",
-      "price": 6.3,
-      "owned": 24.4,
-      "form": 7.8,
-      "net": 188352,
+      "net": 267549,
       "cost_change": 0.1
     },
     {
@@ -3097,9 +3087,19 @@
       "team": "LIV",
       "pos": "MID",
       "price": 8.0,
-      "owned": 33.7,
+      "owned": 34.0,
       "form": 8.2,
-      "net": 186594,
+      "net": 221166,
+      "cost_change": 0.1
+    },
+    {
+      "name": "Calvert-Lewin",
+      "team": "LEE",
+      "pos": "FWD",
+      "price": 6.3,
+      "owned": 24.5,
+      "form": 7.8,
+      "net": 203613,
       "cost_change": 0.1
     },
     {
@@ -3107,9 +3107,9 @@
       "team": "NFO",
       "pos": "MID",
       "price": 8.0,
-      "owned": 14.4,
+      "owned": 14.6,
       "form": 6.5,
-      "net": 104179,
+      "net": 127228,
       "cost_change": 0.1
     },
     {
@@ -3117,9 +3117,9 @@
       "team": "MUN",
       "pos": "MID",
       "price": 11.6,
-      "owned": 20.7,
+      "owned": 21.0,
       "form": 5.8,
-      "net": 103746,
+      "net": 117618,
       "cost_change": 0.0
     },
     {
@@ -3127,9 +3127,9 @@
       "team": "MUN",
       "pos": "MID",
       "price": 7.7,
-      "owned": 6.0,
+      "owned": 6.1,
       "form": 4.2,
-      "net": 103121,
+      "net": 115828,
       "cost_change": 0.0
     },
     {
@@ -3137,9 +3137,9 @@
       "team": "BHA",
       "pos": "DEF",
       "price": 5.4,
-      "owned": 12.3,
+      "owned": 12.4,
       "form": 3.8,
-      "net": 74346,
+      "net": 86594,
       "cost_change": 0.0
     },
     {
@@ -3147,9 +3147,9 @@
       "team": "CRY",
       "pos": "FWD",
       "price": 6.3,
-      "owned": 1.8,
+      "owned": 1.9,
       "form": 5.0,
-      "net": 58337,
+      "net": 69720,
       "cost_change": 0.0
     },
     {
@@ -3157,9 +3157,9 @@
       "team": "COV",
       "pos": "MID",
       "price": 5.1,
-      "owned": 4.0,
+      "owned": 4.1,
       "form": 7.5,
-      "net": 57253,
+      "net": 66759,
       "cost_change": 0.1
     },
     {
@@ -3167,9 +3167,9 @@
       "team": "BRE",
       "pos": "FWD",
       "price": 7.7,
-      "owned": 6.4,
+      "owned": 6.6,
       "form": 2.2,
-      "net": 52468,
+      "net": 65821,
       "cost_change": 0.0
     },
     {
@@ -3177,19 +3177,9 @@
       "team": "ARS",
       "pos": "DEF",
       "price": 8.2,
-      "owned": 28.5,
+      "owned": 28.6,
       "form": 3.5,
-      "net": 52420,
-      "cost_change": 0.0
-    },
-    {
-      "name": "Verbruggen",
-      "team": "BHA",
-      "pos": "GK",
-      "price": 4.8,
-      "owned": 26.8,
-      "form": 5.8,
-      "net": 51212,
+      "net": 63678,
       "cost_change": 0.0
     },
     {
@@ -3197,9 +3187,19 @@
       "team": "BRE",
       "pos": "DEF",
       "price": 4.6,
-      "owned": 5.3,
+      "owned": 5.5,
       "form": 6.0,
-      "net": 46252,
+      "net": 60844,
+      "cost_change": 0.0
+    },
+    {
+      "name": "Verbruggen",
+      "team": "BHA",
+      "pos": "GK",
+      "price": 4.8,
+      "owned": 26.9,
+      "form": 5.8,
+      "net": 59352,
       "cost_change": 0.0
     },
     {
@@ -3207,9 +3207,9 @@
       "team": "MCI",
       "pos": "FWD",
       "price": 15.8,
-      "owned": 77.0,
+      "owned": 77.1,
       "form": 6.2,
-      "net": 45271,
+      "net": 51826,
       "cost_change": 0.1
     }
   ],
@@ -3219,9 +3219,9 @@
       "team": "CHE",
       "pos": "MID",
       "price": 8.0,
-      "owned": 43.0,
+      "owned": 42.6,
       "form": 3.0,
-      "net": -208384,
+      "net": -246378,
       "cost_change": -0.1
     },
     {
@@ -3229,9 +3229,9 @@
       "team": "AVL",
       "pos": "FWD",
       "price": 7.1,
-      "owned": 33.0,
+      "owned": 32.8,
       "form": 1.8,
-      "net": -192244,
+      "net": -213906,
       "cost_change": -0.1
     },
     {
@@ -3239,29 +3239,29 @@
       "team": "MCI",
       "pos": "MID",
       "price": 7.5,
-      "owned": 21.2,
+      "owned": 21.1,
       "form": 0.5,
-      "net": -128383,
+      "net": -144814,
       "cost_change": -0.1
     },
     {
       "name": "Calafiori",
       "team": "ARS",
       "pos": "DEF",
-      "price": 5.7,
-      "owned": 41.6,
+      "price": 5.6,
+      "owned": 41.4,
       "form": 0.8,
-      "net": -84374,
-      "cost_change": 0.0
+      "net": -101800,
+      "cost_change": -0.1
     },
     {
       "name": "Palmer",
       "team": "CHE",
       "pos": "MID",
       "price": 9.5,
-      "owned": 17.7,
+      "owned": 17.6,
       "form": 2.8,
-      "net": -73301,
+      "net": -87518,
       "cost_change": -0.1
     },
     {
@@ -3269,9 +3269,9 @@
       "team": "BOU",
       "pos": "MID",
       "price": 7.0,
-      "owned": 37.7,
+      "owned": 37.5,
       "form": 5.2,
-      "net": -63758,
+      "net": -79096,
       "cost_change": 0.0
     },
     {
@@ -3279,9 +3279,9 @@
       "team": "BOU",
       "pos": "FWD",
       "price": 6.8,
-      "owned": 31.5,
+      "owned": 31.3,
       "form": 4.2,
-      "net": -58526,
+      "net": -72713,
       "cost_change": 0.0
     },
     {
@@ -3289,9 +3289,9 @@
       "team": "LIV",
       "pos": "FWD",
       "price": 9.4,
-      "owned": 29.0,
+      "owned": 28.9,
       "form": 2.8,
-      "net": -57492,
+      "net": -64260,
       "cost_change": -0.1
     },
     {
@@ -3299,9 +3299,9 @@
       "team": "ARS",
       "pos": "DEF",
       "price": 4.8,
-      "owned": 21.7,
+      "owned": 21.5,
       "form": 1.2,
-      "net": -42212,
+      "net": -58214,
       "cost_change": 0.0
     },
     {
@@ -3311,7 +3311,7 @@
       "price": 5.5,
       "owned": 5.5,
       "form": 1.0,
-      "net": -39460,
+      "net": -44490,
       "cost_change": 0.0
     },
     {
@@ -3321,17 +3321,7 @@
       "price": 6.6,
       "owned": 14.7,
       "form": 2.5,
-      "net": -36251,
-      "cost_change": 0.0
-    },
-    {
-      "name": "Tarkowski",
-      "team": "EVE",
-      "pos": "DEF",
-      "price": 6.1,
-      "owned": 11.3,
-      "form": -1.0,
-      "net": -35301,
+      "net": -40788,
       "cost_change": 0.0
     },
     {
@@ -3339,9 +3329,9 @@
       "team": "MUN",
       "pos": "MID",
       "price": 7.7,
-      "owned": 13.2,
+      "owned": 13.1,
       "form": 2.0,
-      "net": -34666,
+      "net": -40032,
       "cost_change": 0.0
     },
     {
@@ -3349,9 +3339,19 @@
       "team": "AVL",
       "pos": "MID",
       "price": 6.3,
-      "owned": 9.2,
+      "owned": 9.1,
       "form": 3.2,
-      "net": -33319,
+      "net": -37173,
+      "cost_change": 0.0
+    },
+    {
+      "name": "Tarkowski",
+      "team": "EVE",
+      "pos": "DEF",
+      "price": 6.1,
+      "owned": 11.2,
+      "form": -1.0,
+      "net": -36938,
       "cost_change": 0.0
     }
   ],
@@ -3361,7 +3361,7 @@
       "team": "BHA",
       "pos": "GK",
       "price": 4.8,
-      "owned": 26.8,
+      "owned": 26.9,
       "form": 5.8,
       "val": 16.7,
       "points": 80
@@ -3371,7 +3371,7 @@
       "team": "BHA",
       "pos": "DEF",
       "price": 5.4,
-      "owned": 12.3,
+      "owned": 12.4,
       "form": 3.8,
       "val": 15.7,
       "points": 85
@@ -3381,7 +3381,7 @@
       "team": "HUL",
       "pos": "GK",
       "price": 4.7,
-      "owned": 14.2,
+      "owned": 14.3,
       "form": 6.2,
       "val": 15.7,
       "points": 74
@@ -3391,7 +3391,7 @@
       "team": "BHA",
       "pos": "DEF",
       "price": 5.7,
-      "owned": 52.4,
+      "owned": 52.5,
       "form": 3.5,
       "val": 15.6,
       "points": 89
@@ -3411,7 +3411,7 @@
       "team": "BRE",
       "pos": "DEF",
       "price": 4.6,
-      "owned": 5.3,
+      "owned": 5.5,
       "form": 6.0,
       "val": 14.3,
       "points": 66
@@ -3431,7 +3431,7 @@
       "team": "TOT",
       "pos": "DEF",
       "price": 5.3,
-      "owned": 24.2,
+      "owned": 24.3,
       "form": 3.8,
       "val": 13.6,
       "points": 72
@@ -3441,7 +3441,7 @@
       "team": "COV",
       "pos": "MID",
       "price": 5.1,
-      "owned": 4.0,
+      "owned": 4.1,
       "form": 7.5,
       "val": 13.5,
       "points": 69
@@ -3461,7 +3461,7 @@
       "team": "LEE",
       "pos": "DEF",
       "price": 5.3,
-      "owned": 11.7,
+      "owned": 11.6,
       "form": 3.8,
       "val": 13.4,
       "points": 71
@@ -3471,7 +3471,7 @@
       "team": "HUL",
       "pos": "MID",
       "price": 5.1,
-      "owned": 8.0,
+      "owned": 7.9,
       "form": 4.8,
       "val": 13.1,
       "points": 67
@@ -3503,7 +3503,7 @@
       "team": "COV",
       "pos": "MID",
       "price": 5.1,
-      "owned": 4.0,
+      "owned": 4.1,
       "form": 7.5,
       "val": 1.5
     },
@@ -3521,7 +3521,7 @@
       "team": "SUN",
       "pos": "DEF",
       "price": 4.1,
-      "owned": 1.6,
+      "owned": 1.7,
       "form": 5.8,
       "val": 1.4
     },
@@ -3530,7 +3530,7 @@
       "team": "BRE",
       "pos": "DEF",
       "price": 4.6,
-      "owned": 5.3,
+      "owned": 5.5,
       "form": 6.0,
       "val": 1.3
     },
@@ -3557,7 +3557,7 @@
       "team": "HUL",
       "pos": "GK",
       "price": 4.7,
-      "owned": 14.2,
+      "owned": 14.3,
       "form": 6.2,
       "val": 1.3
     },
@@ -3575,7 +3575,7 @@
       "team": "NEW",
       "pos": "MID",
       "price": 6.4,
-      "owned": 21.9,
+      "owned": 22.3,
       "form": 8.2,
       "val": 1.3
     },
@@ -3584,7 +3584,7 @@
       "team": "SUN",
       "pos": "DEF",
       "price": 3.9,
-      "owned": 2.5,
+      "owned": 2.6,
       "form": 5.0,
       "val": 1.3
     },
@@ -3602,7 +3602,7 @@
       "team": "BRE",
       "pos": "MID",
       "price": 6.2,
-      "owned": 1.2,
+      "owned": 1.3,
       "form": 7.2,
       "val": 1.2
     },
@@ -3611,7 +3611,7 @@
       "team": "BHA",
       "pos": "GK",
       "price": 4.8,
-      "owned": 26.8,
+      "owned": 26.9,
       "form": 5.8,
       "val": 1.2
     },
