@@ -195,7 +195,7 @@
       ]
     },
     "attacking": {
-      "budget_spent": 99.2,
+      "budget_spent": 99.8,
       "captain_id": 411,
       "vice_id": 124,
       "players": [
@@ -248,16 +248,16 @@
           "setpiece": true
         },
         {
-          "id": 279,
-          "name": "Ajayi",
-          "team": "HUL",
+          "id": 504,
+          "name": "Vuskovic",
+          "team": "BHA",
           "pos": "DEF",
-          "price": 4.2,
+          "price": 5.5,
           "starting": true,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": false
+          "setpiece": true
         },
         {
           "id": 306,
@@ -356,11 +356,11 @@
           "setpiece": false
         },
         {
-          "id": 346,
-          "name": "Calvert-Lewin",
-          "team": "LEE",
+          "id": 249,
+          "name": "Barry",
+          "team": "EVE",
           "pos": "FWD",
-          "price": 6.4,
+          "price": 5.7,
           "starting": true,
           "captain": false,
           "vice": false,
