@@ -8,9 +8,9 @@
   },
   "variants": {
     "balanced": {
-      "budget_spent": 94.8,
-      "captain_id": 378,
-      "vice_id": 124,
+      "budget_spent": 89.8,
+      "captain_id": 411,
+      "vice_id": 453,
       "players": [
         {
           "id": 572,
@@ -61,16 +61,16 @@
           "setpiece": false
         },
         {
-          "id": 504,
-          "name": "Vuskovic",
-          "team": "BHA",
+          "id": 566,
+          "name": "Silva",
+          "team": "BOU",
           "pos": "DEF",
-          "price": 5.6,
+          "price": 5.2,
           "starting": true,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": true
+          "setpiece": false
         },
         {
           "id": 334,
@@ -85,9 +85,9 @@
           "setpiece": false
         },
         {
-          "id": 306,
-          "name": "Greaves",
-          "team": "IPS",
+          "id": 175,
+          "name": "van Ewijk",
+          "team": "COV",
           "pos": "DEF",
           "price": 3.8,
           "starting": false,
@@ -97,16 +97,16 @@
           "setpiece": false
         },
         {
-          "id": 378,
-          "name": "McConnell",
-          "team": "LIV",
+          "id": 453,
+          "name": "Barnes",
+          "team": "NEW",
           "pos": "MID",
-          "price": 4.3,
+          "price": 6.5,
           "starting": true,
-          "captain": true,
-          "vice": false,
-          "pens": false,
-          "setpiece": false
+          "captain": false,
+          "vice": true,
+          "pens": true,
+          "setpiece": true
         },
         {
           "id": 124,
@@ -116,7 +116,7 @@
           "price": 6.4,
           "starting": true,
           "captain": false,
-          "vice": true,
+          "vice": false,
           "pens": true,
           "setpiece": true
         },
@@ -133,11 +133,11 @@
           "setpiece": true
         },
         {
-          "id": 426,
-          "name": "B.Fernandes",
-          "team": "MUN",
+          "id": 183,
+          "name": "Rudoni",
+          "team": "COV",
           "pos": "MID",
-          "price": 11.7,
+          "price": 5.1,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -145,15 +145,15 @@
           "setpiece": true
         },
         {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
+          "id": 134,
+          "name": "Oriola",
+          "team": "BHA",
           "pos": "MID",
-          "price": 6.5,
-          "starting": true,
+          "price": 4.3,
+          "starting": false,
           "captain": false,
           "vice": false,
-          "pens": true,
+          "pens": false,
           "setpiece": false
         },
         {
@@ -163,21 +163,21 @@
           "pos": "FWD",
           "price": 15.8,
           "starting": true,
-          "captain": false,
+          "captain": true,
           "vice": false,
           "pens": true,
           "setpiece": false
         },
         {
-          "id": 651,
-          "name": "J.Angulo",
-          "team": "SUN",
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "team": "LEE",
           "pos": "FWD",
-          "price": 4.4,
-          "starting": false,
+          "price": 6.4,
+          "starting": true,
           "captain": false,
           "vice": false,
-          "pens": false,
+          "pens": true,
           "setpiece": false
         },
         {
@@ -195,9 +195,9 @@
       ]
     },
     "attacking": {
-      "budget_spent": 100.0,
+      "budget_spent": 99.8,
       "captain_id": 411,
-      "vice_id": 124,
+      "vice_id": 453,
       "players": [
         {
           "id": 572,
@@ -236,23 +236,23 @@
           "setpiece": false
         },
         {
-          "id": 115,
-          "name": "De Cuyper",
-          "team": "BHA",
+          "id": 566,
+          "name": "Silva",
+          "team": "BOU",
           "pos": "DEF",
-          "price": 5.7,
+          "price": 5.2,
           "starting": true,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": true
+          "setpiece": false
         },
         {
-          "id": 504,
-          "name": "Vuskovic",
-          "team": "BHA",
+          "id": 449,
+          "name": "Hall",
+          "team": "NEW",
           "pos": "DEF",
-          "price": 5.6,
+          "price": 5.2,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -284,6 +284,18 @@
           "setpiece": false
         },
         {
+          "id": 453,
+          "name": "Barnes",
+          "team": "NEW",
+          "pos": "MID",
+          "price": 6.5,
+          "starting": true,
+          "captain": false,
+          "vice": true,
+          "pens": true,
+          "setpiece": true
+        },
+        {
           "id": 124,
           "name": "Gro\u00df",
           "team": "BHA",
@@ -291,8 +303,20 @@
           "price": 6.4,
           "starting": true,
           "captain": false,
-          "vice": true,
+          "vice": false,
           "pens": true,
+          "setpiece": true
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "team": "LIV",
+          "pos": "MID",
+          "price": 8.1,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": false,
           "setpiece": true
         },
         {
@@ -320,30 +344,6 @@
           "setpiece": true
         },
         {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
-          "pos": "MID",
-          "price": 6.5,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": true,
-          "setpiece": false
-        },
-        {
-          "id": 366,
-          "name": "Wirtz",
-          "team": "LIV",
-          "pos": "MID",
-          "price": 8.1,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": false,
-          "setpiece": true
-        },
-        {
           "id": 411,
           "name": "Haaland",
           "team": "MCI",
@@ -356,11 +356,11 @@
           "setpiece": false
         },
         {
-          "id": 249,
-          "name": "Barry",
-          "team": "EVE",
+          "id": 346,
+          "name": "Calvert-Lewin",
+          "team": "LEE",
           "pos": "FWD",
-          "price": 5.7,
+          "price": 6.4,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -382,8 +382,8 @@
       ]
     },
     "value": {
-      "budget_spent": 85.6,
-      "captain_id": 378,
+      "budget_spent": 89.4,
+      "captain_id": 453,
       "vice_id": 124,
       "players": [
         {
@@ -411,18 +411,6 @@
           "setpiece": false
         },
         {
-          "id": 179,
-          "name": "Latibeaudiere",
-          "team": "COV",
-          "pos": "DEF",
-          "price": 3.9,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": false,
-          "setpiece": false
-        },
-        {
           "id": 60,
           "name": "Hill",
           "team": "BOU",
@@ -435,16 +423,16 @@
           "setpiece": false
         },
         {
-          "id": 504,
-          "name": "Vuskovic",
-          "team": "BHA",
+          "id": 179,
+          "name": "Latibeaudiere",
+          "team": "COV",
           "pos": "DEF",
-          "price": 5.6,
+          "price": 3.9,
           "starting": true,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": true
+          "setpiece": false
         },
         {
           "id": 334,
@@ -471,16 +459,28 @@
           "setpiece": false
         },
         {
-          "id": 378,
-          "name": "McConnell",
-          "team": "LIV",
+          "id": 504,
+          "name": "Vuskovic",
+          "team": "BHA",
+          "pos": "DEF",
+          "price": 5.6,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": false,
+          "setpiece": true
+        },
+        {
+          "id": 453,
+          "name": "Barnes",
+          "team": "NEW",
           "pos": "MID",
-          "price": 4.3,
+          "price": 6.5,
           "starting": true,
           "captain": true,
           "vice": false,
-          "pens": false,
-          "setpiece": false
+          "pens": true,
+          "setpiece": true
         },
         {
           "id": 124,
@@ -492,6 +492,18 @@
           "captain": false,
           "vice": true,
           "pens": true,
+          "setpiece": true
+        },
+        {
+          "id": 366,
+          "name": "Wirtz",
+          "team": "LIV",
+          "pos": "MID",
+          "price": 8.1,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": false,
           "setpiece": true
         },
         {
@@ -507,28 +519,16 @@
           "setpiece": true
         },
         {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
-          "pos": "MID",
-          "price": 6.5,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": true,
-          "setpiece": false
-        },
-        {
-          "id": 212,
-          "name": "Hughes",
-          "team": "CRY",
+          "id": 51,
+          "name": "George Hemmings",
+          "team": "AVL",
           "pos": "MID",
           "price": 4.2,
           "starting": false,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": true
+          "setpiece": false
         },
         {
           "id": 411,
@@ -569,9 +569,9 @@
       ]
     }
   },
-  "budget_spent": 94.8,
-  "captain_id": 378,
-  "vice_id": 124,
+  "budget_spent": 89.8,
+  "captain_id": 411,
+  "vice_id": 453,
   "players": [
     {
       "id": 572,
@@ -622,16 +622,16 @@
       "setpiece": false
     },
     {
-      "id": 504,
-      "name": "Vuskovic",
-      "team": "BHA",
+      "id": 566,
+      "name": "Silva",
+      "team": "BOU",
       "pos": "DEF",
-      "price": 5.6,
+      "price": 5.2,
       "starting": true,
       "captain": false,
       "vice": false,
       "pens": false,
-      "setpiece": true
+      "setpiece": false
     },
     {
       "id": 334,
@@ -646,9 +646,9 @@
       "setpiece": false
     },
     {
-      "id": 306,
-      "name": "Greaves",
-      "team": "IPS",
+      "id": 175,
+      "name": "van Ewijk",
+      "team": "COV",
       "pos": "DEF",
       "price": 3.8,
       "starting": false,
@@ -658,16 +658,16 @@
       "setpiece": false
     },
     {
-      "id": 378,
-      "name": "McConnell",
-      "team": "LIV",
+      "id": 453,
+      "name": "Barnes",
+      "team": "NEW",
       "pos": "MID",
-      "price": 4.3,
+      "price": 6.5,
       "starting": true,
-      "captain": true,
-      "vice": false,
-      "pens": false,
-      "setpiece": false
+      "captain": false,
+      "vice": true,
+      "pens": true,
+      "setpiece": true
     },
     {
       "id": 124,
@@ -677,7 +677,7 @@
       "price": 6.4,
       "starting": true,
       "captain": false,
-      "vice": true,
+      "vice": false,
       "pens": true,
       "setpiece": true
     },
@@ -694,11 +694,11 @@
       "setpiece": true
     },
     {
-      "id": 426,
-      "name": "B.Fernandes",
-      "team": "MUN",
+      "id": 183,
+      "name": "Rudoni",
+      "team": "COV",
       "pos": "MID",
-      "price": 11.7,
+      "price": 5.1,
       "starting": true,
       "captain": false,
       "vice": false,
@@ -706,15 +706,15 @@
       "setpiece": true
     },
     {
-      "id": 453,
-      "name": "Barnes",
-      "team": "NEW",
+      "id": 134,
+      "name": "Oriola",
+      "team": "BHA",
       "pos": "MID",
-      "price": 6.5,
-      "starting": true,
+      "price": 4.3,
+      "starting": false,
       "captain": false,
       "vice": false,
-      "pens": true,
+      "pens": false,
       "setpiece": false
     },
     {
@@ -724,21 +724,21 @@
       "pos": "FWD",
       "price": 15.8,
       "starting": true,
-      "captain": false,
+      "captain": true,
       "vice": false,
       "pens": true,
       "setpiece": false
     },
     {
-      "id": 651,
-      "name": "J.Angulo",
-      "team": "SUN",
+      "id": 346,
+      "name": "Calvert-Lewin",
+      "team": "LEE",
       "pos": "FWD",
-      "price": 4.4,
-      "starting": false,
+      "price": 6.4,
+      "starting": true,
       "captain": false,
       "vice": false,
-      "pens": false,
+      "pens": true,
       "setpiece": false
     },
     {
