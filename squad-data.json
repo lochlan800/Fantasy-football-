@@ -121,18 +121,6 @@
           "setpiece": true
         },
         {
-          "id": 426,
-          "name": "B.Fernandes",
-          "team": "MUN",
-          "pos": "MID",
-          "price": 11.7,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": true,
-          "setpiece": true
-        },
-        {
           "id": 127,
           "name": "Gomez",
           "team": "BHA",
@@ -142,6 +130,18 @@
           "captain": false,
           "vice": false,
           "pens": false,
+          "setpiece": true
+        },
+        {
+          "id": 426,
+          "name": "B.Fernandes",
+          "team": "MUN",
+          "pos": "MID",
+          "price": 11.7,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": true,
           "setpiece": true
         },
         {
@@ -195,7 +195,7 @@
       ]
     },
     "attacking": {
-      "budget_spent": 99.1,
+      "budget_spent": 97.3,
       "captain_id": 411,
       "vice_id": 453,
       "players": [
@@ -224,18 +224,6 @@
           "setpiece": false
         },
         {
-          "id": 115,
-          "name": "De Cuyper",
-          "team": "BHA",
-          "pos": "DEF",
-          "price": 5.8,
-          "starting": true,
-          "captain": false,
-          "vice": false,
-          "pens": false,
-          "setpiece": true
-        },
-        {
           "id": 449,
           "name": "Hall",
           "team": "NEW",
@@ -248,16 +236,28 @@
           "setpiece": true
         },
         {
-          "id": 534,
-          "name": "Hume",
-          "team": "SUN",
+          "id": 60,
+          "name": "Hill",
+          "team": "BOU",
           "pos": "DEF",
-          "price": 4.1,
+          "price": 5.9,
           "starting": true,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": true
+          "setpiece": false
+        },
+        {
+          "id": 566,
+          "name": "Silva",
+          "team": "BOU",
+          "pos": "DEF",
+          "price": 5.3,
+          "starting": true,
+          "captain": false,
+          "vice": false,
+          "pens": false,
+          "setpiece": false
         },
         {
           "id": 306,
@@ -332,11 +332,11 @@
           "setpiece": true
         },
         {
-          "id": 366,
-          "name": "Wirtz",
-          "team": "LIV",
+          "id": 127,
+          "name": "Gomez",
+          "team": "BHA",
           "pos": "MID",
-          "price": 8.1,
+          "price": 5.0,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -682,18 +682,6 @@
       "setpiece": true
     },
     {
-      "id": 426,
-      "name": "B.Fernandes",
-      "team": "MUN",
-      "pos": "MID",
-      "price": 11.7,
-      "starting": true,
-      "captain": false,
-      "vice": false,
-      "pens": true,
-      "setpiece": true
-    },
-    {
       "id": 127,
       "name": "Gomez",
       "team": "BHA",
@@ -703,6 +691,18 @@
       "captain": false,
       "vice": false,
       "pens": false,
+      "setpiece": true
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "pos": "MID",
+      "price": 11.7,
+      "starting": true,
+      "captain": false,
+      "vice": false,
+      "pens": true,
       "setpiece": true
     },
     {
