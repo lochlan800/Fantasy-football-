@@ -61,11 +61,11 @@
           "setpiece": false
         },
         {
-          "id": 334,
-          "name": "Muharemovi\u0107",
-          "team": "LEE",
+          "id": 566,
+          "name": "Silva",
+          "team": "BOU",
           "pos": "DEF",
-          "price": 5.5,
+          "price": 5.3,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -73,11 +73,11 @@
           "setpiece": false
         },
         {
-          "id": 566,
-          "name": "Silva",
-          "team": "BOU",
+          "id": 334,
+          "name": "Muharemovi\u0107",
+          "team": "LEE",
           "pos": "DEF",
-          "price": 5.3,
+          "price": 5.5,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -384,7 +384,7 @@
     "value": {
       "budget_spent": 93.5,
       "captain_id": 127,
-      "vice_id": 124,
+      "vice_id": 453,
       "players": [
         {
           "id": 109,
@@ -483,11 +483,11 @@
           "setpiece": true
         },
         {
-          "id": 124,
-          "name": "Gro\u00df",
-          "team": "BHA",
+          "id": 453,
+          "name": "Barnes",
+          "team": "NEW",
           "pos": "MID",
-          "price": 6.4,
+          "price": 6.6,
           "starting": true,
           "captain": false,
           "vice": true,
@@ -495,11 +495,11 @@
           "setpiece": true
         },
         {
-          "id": 453,
-          "name": "Barnes",
-          "team": "NEW",
+          "id": 124,
+          "name": "Gro\u00df",
+          "team": "BHA",
           "pos": "MID",
-          "price": 6.6,
+          "price": 6.4,
           "starting": true,
           "captain": false,
           "vice": false,
@@ -622,11 +622,11 @@
       "setpiece": false
     },
     {
-      "id": 334,
-      "name": "Muharemovi\u0107",
-      "team": "LEE",
+      "id": 566,
+      "name": "Silva",
+      "team": "BOU",
       "pos": "DEF",
-      "price": 5.5,
+      "price": 5.3,
       "starting": true,
       "captain": false,
       "vice": false,
@@ -634,11 +634,11 @@
       "setpiece": false
     },
     {
-      "id": 566,
-      "name": "Silva",
-      "team": "BOU",
+      "id": 334,
+      "name": "Muharemovi\u0107",
+      "team": "LEE",
       "pos": "DEF",
-      "price": 5.3,
+      "price": 5.5,
       "starting": true,
       "captain": false,
       "vice": false,
