@@ -25,9 +25,9 @@
           "setpiece": false
         },
         {
-          "id": 497,
-          "name": "Dubravka",
-          "team": "TOT",
+          "id": 301,
+          "name": "Palmer",
+          "team": "IPS",
           "pos": "GK",
           "price": 3.8,
           "starting": false,
@@ -145,16 +145,16 @@
           "setpiece": true
         },
         {
-          "id": 288,
-          "name": "Dowell",
-          "team": "HUL",
+          "id": 212,
+          "name": "Hughes",
+          "team": "CRY",
           "pos": "MID",
           "price": 4.2,
           "starting": false,
           "captain": false,
           "vice": false,
           "pens": false,
-          "setpiece": false
+          "setpiece": true
         },
         {
           "id": 411,
@@ -212,9 +212,9 @@
           "setpiece": false
         },
         {
-          "id": 497,
-          "name": "Dubravka",
-          "team": "TOT",
+          "id": 301,
+          "name": "Palmer",
+          "team": "IPS",
           "pos": "GK",
           "price": 3.8,
           "starting": false,
@@ -272,9 +272,9 @@
           "setpiece": false
         },
         {
-          "id": 306,
-          "name": "Greaves",
-          "team": "IPS",
+          "id": 508,
+          "name": "Davies",
+          "team": "TOT",
           "pos": "DEF",
           "price": 3.8,
           "starting": false,
@@ -399,9 +399,9 @@
           "setpiece": false
         },
         {
-          "id": 497,
-          "name": "Dubravka",
-          "team": "TOT",
+          "id": 301,
+          "name": "Palmer",
+          "team": "IPS",
           "pos": "GK",
           "price": 3.8,
           "starting": false,
@@ -586,9 +586,9 @@
       "setpiece": false
     },
     {
-      "id": 497,
-      "name": "Dubravka",
-      "team": "TOT",
+      "id": 301,
+      "name": "Palmer",
+      "team": "IPS",
       "pos": "GK",
       "price": 3.8,
       "starting": false,
@@ -706,16 +706,16 @@
       "setpiece": true
     },
     {
-      "id": 288,
-      "name": "Dowell",
-      "team": "HUL",
+      "id": 212,
+      "name": "Hughes",
+      "team": "CRY",
       "pos": "MID",
       "price": 4.2,
       "starting": false,
       "captain": false,
       "vice": false,
       "pens": false,
-      "setpiece": false
+      "setpiece": true
     },
     {
       "id": 411,
